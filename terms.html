@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>利用規約 | G.D.T. Lab</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600&family=DM+Mono:wght@400;500&display=swap');
+
+  :root {
+    --bg: #0e0e0e;
+    --surface: #161616;
+    --border: #2a2a2a;
+    --text: #d4cfc8;
+    --text-dim: #6b6560;
+    --accent: #c8a96e;
+    --accent-dim: #7a6540;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Shippori Mincho', serif;
+    font-size: 15px;
+    line-height: 1.9;
+    min-height: 100vh;
+  }
+
+  .header {
+    border-bottom: 1px solid var(--border);
+    padding: 32px 0;
+  }
+
+  .header-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 32px;
+    display: flex;
+    align-items: baseline;
+    gap: 24px;
+  }
+
+  .logo {
+    font-family: 'DM Mono', monospace;
+    font-size: 13px;
+    letter-spacing: 0.15em;
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  .header-title {
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    color: var(--text-dim);
+    font-family: 'DM Mono', monospace;
+  }
+
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 64px 32px 120px;
+  }
+
+  .doc-title {
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+    color: #e8e2d9;
+  }
+
+  .doc-meta {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--text-dim);
+    letter-spacing: 0.1em;
+    margin-bottom: 56px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  section {
+    margin-bottom: 48px;
+  }
+
+  h2 {
+    font-size: 13px;
+    font-family: 'DM Mono', monospace;
+    letter-spacing: 0.2em;
+    color: var(--accent);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  h2::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  p {
+    color: var(--text);
+    margin-bottom: 12px;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  ul li {
+    padding: 8px 0 8px 20px;
+    position: relative;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+  }
+
+  ul li:first-child {
+    border-top: 1px solid var(--border);
+  }
+
+  ul li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--accent-dim);
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+  }
+
+  .notice-box {
+    background: var(--surface);
+    border-left: 2px solid var(--accent);
+    padding: 20px 24px;
+    margin: 24px 0;
+  }
+
+  .notice-box p {
+    margin: 0;
+    font-size: 14px;
+  }
+
+  .emphasis-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 2px solid var(--accent);
+    padding: 24px;
+    margin: 24px 0;
+  }
+
+  .emphasis-box p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 2;
+  }
+
+  .footer {
+    border-top: 1px solid var(--border);
+    padding: 32px;
+    text-align: center;
+  }
+
+  .footer p {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--text-dim);
+    letter-spacing: 0.1em;
+    margin: 0;
+  }
+
+  a.nav-link {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--accent);
+    text-decoration: none;
+    letter-spacing: 0.1em;
+  }
+
+  a.nav-link:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <a href="#" class="logo">G.D.T. LAB</a>
+    <span class="header-title">TERMS OF SERVICE</span>
+    <span style="flex:1"></span>
+    <a href="privacy.html" class="nav-link">プライバシーポリシー →</a>
+  </div>
+</header>
+
+<main>
+  <h1 class="doc-title">利用規約</h1>
+  <p class="doc-meta">制定日：2026年__月__日　／　最終更新：2026年__月__日</p>
+
+  <section>
+    <h2>01　本サービスについて</h2>
+    <p>GDT Life（以下「本サービス」）は、G.D.T. Lab（以下「当社」）が提供する言語傾向・心理重力診断サービスです。</p>
+    <p>本サービスは、<strong>Gravity Dynamics Theory（重力動力学理論、以下GDT）</strong>に基づいて設計されています。GDTとは、人間の言語表現・思考・行動傾向をM（探求）・V（生命力）・S（感覚）・T（時間）・G（重力場）・W（場の共鳴）・B（身体性）の7軸でスコア化し、重力場としての心理的傾向（Φ値）を算出する、当社独自の理論体系です。</p>
+    <div class="notice-box">
+      <p>本サービスの診断は、<strong>回答時点における言語傾向と心理的重力の記録</strong>です。あなたの本質・能力・適性・将来性を評価・判定するものではありません。「今のあなた」を映す記録として、ご活用ください。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>02　免責事項</h2>
+    <div class="emphasis-box">
+      <p>
+        ① 本サービスの診断結果は、医学的・心理学的・精神医学的な診断ではありません。<br>
+        ② 本サービスはGDTという独自理論に基づくものであり、学術的・公的機関による認定を受けたものではありません。<br>
+        ③ 診断結果の正確性・完全性・有用性について、当社は保証しません。<br>
+        ④ 診断結果に基づく判断・行動・意思決定の結果について、当社は一切の責任を負いません。<br>
+        ⑤ 本サービスは、就職・転職・進路選択等における唯一の判断根拠としての使用を意図していません。
+      </p>
+    </div>
+    <p>心身の不調を感じている方は、医師や専門家にご相談ください。</p>
+  </section>
+
+  <section>
+    <h2>03　利用条件</h2>
+    <ul>
+      <li>本規約に同意した上でご利用ください</li>
+      <li>18歳未満の方は、保護者の同意を得た上でのご利用を推奨します</li>
+      <li>1メールアドレスにつき複数回の診断を受けることができます（期間をおいての再診断を推奨します）</li>
+      <li>診断結果の第三者への無断転載・商業利用を禁じます</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>04　禁止事項</h2>
+    <ul>
+      <li>虚偽の情報を入力しての利用</li>
+      <li>サービスへの不正アクセス・システムへの攻撃</li>
+      <li>診断結果を用いた他者の評価・選別・差別的取り扱い</li>
+      <li>当社の知的財産（GDT理論・設問・カルテ構成等）の無断複製・転用</li>
+      <li>その他、当社が不適切と判断する利用</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>05　知的財産</h2>
+    <p>本サービスに含まれるGDT理論、7軸スコアリング体系、設問設計、カルテ生成ロジック、およびすべてのテキスト・デザインの著作権はG.D.T. Labに帰属します。</p>
+    <p>ユーザーが入力した回答データの著作権はユーザーに帰属しますが、当社はサービス改善・理論検証を目的として匿名化した上で利用できるものとします。</p>
+  </section>
+
+  <section>
+    <h2>06　サービスの変更・停止</h2>
+    <p>当社は、事前の通知なくサービスの内容変更・一時停止・終了を行う場合があります。これによってユーザーに損害が生じた場合でも、当社は責任を負いません。</p>
+  </section>
+
+  <section>
+    <h2>07　準拠法・管轄</h2>
+    <p>本規約は日本法を準拠法とし、紛争が生じた場合は大阪地方裁判所を第一審の専属的合意管轄裁判所とします。</p>
+  </section>
+
+  <section>
+    <h2>08　規約の変更</h2>
+    <p>当社は本規約を随時変更できます。重要な変更は本サービス上で告知します。変更後も継続してご利用いただいた場合、変更後の規約に同意したものとみなします。</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© 2026 G.D.T. Lab　／　<a href="privacy.html" class="nav-link">プライバシーポリシー</a></p>
+</footer>
+
+</body>
+</html>
